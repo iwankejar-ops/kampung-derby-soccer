@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampung Derby Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b141c; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #e8eef4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #1d4d2b;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.55);
+  }
+  .help { font-size: 14px; opacity: 0.85; text-align: center; line-height: 1.5; }
+  .help b { color: #ffd23e; }
+  .help .keys { color: #9fc3e8; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="help">
+  <b>Kampung Derby Soccer</b> — Singo Merah vs Garuda Biru, 5 lawan 5, dua menit.<br>
+  <span class="keys">WASD / panah</span> gerak &nbsp;•&nbsp; <span class="keys">Spasi</span> tendang &nbsp;•&nbsp; <span class="keys">X</span> oper &nbsp;•&nbsp; <span class="keys">Shift</span> lari &nbsp;•&nbsp; <span class="keys">Tab</span> ganti pemain &nbsp;•&nbsp; klik mouse untuk lari ke titik itu &nbsp;•&nbsp; <span class="keys">P</span> jeda &nbsp;•&nbsp; <span class="keys">M</span> bisu
+</div>
+<noscript>Kampung Derby Soccer butuh JavaScript untuk jalan.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
